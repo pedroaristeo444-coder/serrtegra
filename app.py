@@ -20,7 +20,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # --- 2. CONFIGURACIÓN DE BASE DE DATOS ---
-URL_BASE_DATOS = "postgresql://postgres:Fisicabtf62026@db.bzhjjbfkrirukiytvero.supabase.co:5432/postgres"
+URL_BASE_DATOS = "postgresql://postgres.bzhjjbfkrirukiytvero:AQUI_TU_CONTRASEÑA@aws-0-us-west-2.pooler.supabase.com:6543/postgres"
 
 def conectar_db():
     return psycopg2.connect(URL_BASE_DATOS)
