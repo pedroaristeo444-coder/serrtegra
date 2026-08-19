@@ -8,7 +8,7 @@ from datetime import datetime
 
 # --- 1. CONFIGURACIÓN DE LA PÁGINA ---
 st.set_page_config(
-    page_title="Sertegra - Inventario Industrial",
+    page_title="SERTTEGRA",
     page_icon="🗜️",
     layout="wide"
 )
