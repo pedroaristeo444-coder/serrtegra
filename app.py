@@ -156,7 +156,7 @@ with st.sidebar.expander("🧮 Calculadora de Resistencias"):
     except: st.error("Error en el cálculo")
 
 # --- 6. INTERFAZ PRINCIPAL Y TABLA ---
-st.markdown('<div class="main-title">🗜️ Sertegra - Inventario Industrial de Planta</div>', unsafe_allow_html=True)
+st.markdown('<div class="main-title">🗜️ SERTTEGRA </div>', unsafe_allow_html=True)
 
 def obtener_imagen_componente(id_p):
     try:
